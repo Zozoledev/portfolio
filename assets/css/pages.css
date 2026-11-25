@@ -1,0 +1,81 @@
+html{
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 3%;
+}
+header {
+    display : flex;
+    justify-content : space-between;
+    align-items: center;
+}
+
+header nav {
+    display: flex;
+    gap : 40px;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 10vw, 4.75rem);
+  line-height: 94%;
+}
+
+.projets{
+    list-style: none;
+    padding: 0;
+    counter-reset: projet;
+}                                                                                             
+.projets li{        
+    counter-increment: projet; 
+    display: flex;
+    align-items: baseline;                                                                           
+    padding-left: 1rem;     
+    border-top: 1px solid #1f1b16;
+}
+
+.projets li::before {
+  content: counter(projet, decimal-leading-zero);
+  color: #b23a0a;
+  font-weight: 500;
+}
+
+.projet {
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+}
+
+.projet h3 {
+  flex: 0 0 12rem; 
+  padding-left: 3rem;
+}
+
+.tuiles {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  
+}
+
+.tuiles li{
+    border: 2px solid #1f1b16;
+    border-radius: 10%;
+    padding: 10%;
+}
+
+
+.tuile img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
+.tuile span{
+    display: grid;
+    justify-content: center;
+}

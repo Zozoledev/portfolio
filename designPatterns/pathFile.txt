@@ -1,0 +1,18 @@
+portfolio/
+├── index.html              # accueil : présentation, projets en cours, tuiles
+├── langage.html            # page unique réutilisée pour tous les langages
+├── data/
+│   ├── projets.json        # tous tes projets (nom, description, langages, statut, liens)
+│   └── langages.json       # nom, logo, couleur de chaque langage
+├── assets/
+│   ├── css/
+│   │   ├── base.css        # variables (couleurs, polices), reset
+│   │   ├── components.css  # tuiles, cartes projet, nav
+│   │   └── pages.css       # styles spécifiques à chaque page
+│   ├── js/
+│   │   ├── main.js
+│   │   └── projets.js      # charge le JSON, filtre, affiche
+│   ├── img/
+│   │   └── projets/        # captures d'écran
+│   └── logos/              # un logo par langage
+└── README.md
