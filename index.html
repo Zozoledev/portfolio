@@ -5,11 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="stylesheet" href="assets/css/pages.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <script src="assets/js/projetMain.js" defer></script>
     <title>Portfolio</title>
   </head>
   <body>
     <header>
-        <a href="/">Mottier Enzo</a>
+        <a href="/" class="prenom">Mottier Enzo</a>
         <nav>
             <a href="#">Projets</a>
             <a href="#">Langages</a>
@@ -17,17 +19,17 @@
         </nav>
     </header>
     <main>
-        <section>
-            <h1>Étudiant en info, <em> fabrique des trucs </em> qui tournent</h1>
+        <section class="presentation">
+            <h1>Étudiant en info, <em> en recherche d'un stage.</em></h1>
             <p>L3 Informatique avec option IA et aide à la décision. Je codes des jeux, des bots discord, des apps pendant mon temp libre.</p>
         </section>
         <section>
-            <h2>En cours</h2>
-            <ol class="projets">
-                <li><div class="projet"><h3>Dezerter</h3><p>Jeux 2D sous Unity</p></div></li>
-                <li><div class="projet"><h3>CringeBroker</h3><p>Bot discord et simulation de bourse</p></div></li>
-                <li><div class="projet"><h3>CubeSolver</h3><p>Résolveur de Rubik's Cube</p></div></li>
-            </ol>
+            <h2>Projets en cours...</h2>
+            <div class="projets" id="projets">
+                <div class="projet"><p>1</p><h3>Dezerter</h3><p>Jeux 2D sous Unity</p></div>
+                <div class="projet"><p>2</p><h3>CringeBroker</h3><p>Bot discord et simulation de bourse</p></div>
+                <div class="projet"><p>3</p><h3>CubeSolver</h3><p>Résolveur de Rubik's Cube</p></div>
+            </div>
         </section>
         <section>
             <ul class="tuiles">

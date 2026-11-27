@@ -1,0 +1,17 @@
+{
+    "projet":[
+        {
+            "nom": "Dezerter",
+            "description": "Jeux 2D sous Unity"
+        },
+        {
+            "nom": "CringeBroker",
+            "description" : "Bot discord et simulation de bourse"
+        },
+        {
+            "nom" : "CubeSolver",
+            "description": "Résolveur de Rubik's Cube"
+
+        }
+    ]
+}

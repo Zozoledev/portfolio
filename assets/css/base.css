@@ -1,0 +1,65 @@
+:root{
+    --couleur-principale-fond : #f6f1e7;
+    --couleur-principal-texte : #1f1b16;
+    --couleur-texte-mise-en-evidence : #b23a0a;
+    --couleur-petit-texte : #4a423a;
+
+
+}
+
+@font-face {
+    font-family: "Fraunces";
+    src: url("../fonts/Fraunces/Fraunces-VariableFont_SOFT\,WONK\,opsz\,wght.ttf");
+}
+
+@font-face {
+    font-family: "Fraunces";
+    src: url("../fonts/Fraunces/Fraunces-Italic-VariableFont_SOFT\,WONK\,opsz\,wght.ttf");
+    font-style: italic;
+}
+
+
+html{
+    background-color: var(--couleur-principale-fond);
+    color: var(--couleur-principal-texte);
+    font-family: "Fraunces";
+}
+
+span, p{
+    font-size: 1rem;
+
+}
+
+em{
+    color: #b23a0a;
+    font-style: italic;
+    font-family: "Fraunces";   
+     
+}
+
+a{
+    color : var(--couleur-principal-texte)
+}
+
+.presentation p{
+    color : var(--couleur-petit-texte);
+    font-size: 1.25rem
+}
+
+.numberProject{
+    color: var(--couleur-texte-mise-en-evidence);
+
+}
+
+.projets h3{
+    font-size: 1.5rem;
+}
+
+.prenom{
+    font-size:1.6rem
+}
+
+.border_tuile:hover {
+  background: #1f1b16;
+  color: #f6f1e7;
+}

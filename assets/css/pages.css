@@ -27,25 +27,15 @@ h1 {
     list-style: none;
     padding: 0;
     counter-reset: projet;
+    
 }                                                                                             
-.projets li{        
-    counter-increment: projet; 
-    display: flex;
-    align-items: baseline;                                                                           
-    padding-left: 1rem;     
-    border-top: 1px solid #1f1b16;
-}
-
-.projets li::before {
-  content: counter(projet, decimal-leading-zero);
-  color: #b23a0a;
-  font-weight: 500;
-}
 
 .projet {
   display: flex;
   align-items: baseline;
   gap: 1.5rem;
+  border-top: 1px solid #1f1b16;
+  padding-left: 3%;
 }
 
 .projet h3 {
@@ -57,10 +47,11 @@ h1 {
   list-style: none;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 0.5fr));
+  grid-template-columns: repeat(auto-fit, minmax(50px, 8rem));
   gap: 16px;
   
 }
+
 
 .tuiles li{
     border: 2px solid #1f1b16;
