@@ -3,6 +3,7 @@
     --couleur-principal-texte : #1f1b16;
     --couleur-texte-mise-en-evidence : #b23a0a;
     --couleur-petit-texte : #4a423a;
+    --couleur-principale-frise : #8d837071;
 
 
 }
@@ -62,4 +63,10 @@ a{
 .border_tuile:hover {
   background: #1f1b16;
   color: #f6f1e7;
+}
+
+.frises{
+    background-color: var(--couleur-principale-frise);
+    box-shadow: inset 0 0 10px #42341a;
+
 }

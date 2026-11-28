@@ -70,3 +70,38 @@ h1 {
     display: grid;
     justify-content: center;
 }
+
+.frises{
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+}
+
+.frise-liste{
+  flex: 0 0 100%; /* 100% pour 1 slide visible à la fois, ou une largeur fixe ex: 300px */
+  scroll-snap-align: start;
+  place-items: center;
+  display: grid;
+  grid-template-columns: repeat(2,20rem);
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  
+}
+
+.frise-liste li{
+  display: grid;
+  justify-items: center;
+ 
+}
+.frise-liste p{
+  margin: 0 0 0 0;
+}
+
+.frise-liste img{
+  width: 10rem;
+  height : 5rem;
+  object-fit: cover;
+  border-radius: 50%;
+}
