@@ -2,15 +2,18 @@
     "projet":[
         {
             "nom": "Dezerter",
-            "description": "Jeux 2D sous Unity"
+            "description": "Jeux 2D sous Unity",
+            "url" : "https://github.com/Zozoledev/Dezert"
         },
         {
             "nom": "CringeBroker",
-            "description" : "Bot discord et simulation de bourse"
+            "description" : "Bot discord et simulation de bourse",
+            "url" : ""
         },
         {
             "nom" : "CubeSolver",
-            "description": "Résolveur de Rubik's Cube"
+            "description": "Résolveur de Rubik's Cube",
+            "url" : ""
 
         }
     ]

@@ -23,6 +23,8 @@ h1 {
   line-height: 94%;
 }
 
+
+
 .projets{
     list-style: none;
     padding: 0;
@@ -71,6 +73,8 @@ h1 {
     justify-content: center;
 }
 
+/*frise*/
+
 .frises{
   display: flex;
   gap: 1rem;
@@ -84,7 +88,7 @@ h1 {
   scroll-snap-align: start;
   place-items: center;
   display: grid;
-  grid-template-columns: repeat(2,20rem);
+  grid-template-columns: repeat(3,1fr);
   padding-top: 2rem;
   padding-bottom: 2rem;
   
@@ -99,9 +103,55 @@ h1 {
   margin: 0 0 0 0;
 }
 
+.bulle{
+  font-weight: bold;
+}
+
+
+time{
+  font-size: 0.8rem;
+}
+
 .frise-liste img{
   width: 10rem;
   height : 5rem;
   object-fit: cover;
   border-radius: 50%;
 }
+
+
+/*animation*/
+
+@media (prefers-reduced-motion: reduce) {
+  .tuile:hover {
+    transform: none;
+    animation: none;
+  }
+}
+
+/*
+.border_tuile{
+  transition: transform 0.15 ease;
+}
+
+.border_tuile:hover{
+  transform: rotate(-5deg);
+}*/
+
+@keyframes wiggle {
+  0%   { transform: rotate(0); }
+  25%  { transform: rotate(-4deg); }
+  75%  { transform: rotate(4deg); }
+  100% { transform: rotate(0); }
+}
+
+.border_tuile:hover {
+  animation: wiggle 0.4s ease;
+}
+
+.travaux{
+  display: block; 
+  margin: 0 auto;
+  width: 20%;
+}
+

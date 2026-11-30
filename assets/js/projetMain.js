@@ -30,9 +30,21 @@ async function ChargerJSON(){
                 div.appendChild(firstP);
 
                 //H3
+                let a = document.createElement("a");
+                if(d.url == ""){
+                    a.href = "./../../entravaux.html";
+                }else{
+                    a.href = d.url;
+                    a.target = "_blank"; 
+                    a.rel = "noopener noreferrer";
+
+                }
+                
+                
                 let h3 = document.createElement("h3");
                 h3.textContent = d.nom;
-                div.appendChild(h3);
+                a.appendChild(h3);
+                div.appendChild(a);
 
                 //LE DERNIER P LA DESCRIPTION
                 let descritpion = document.createElement("p");

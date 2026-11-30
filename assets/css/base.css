@@ -3,7 +3,7 @@
     --couleur-principal-texte : #1f1b16;
     --couleur-texte-mise-en-evidence : #b23a0a;
     --couleur-petit-texte : #4a423a;
-    --couleur-principale-frise : #8d837071;
+    --couleur-principale-frise : #8d837036;
 
 
 }
@@ -42,6 +42,10 @@ a{
     color : var(--couleur-principal-texte)
 }
 
+ a:hover{
+  color: var(--couleur-texte-mise-en-evidence);
+}
+
 .presentation p{
     color : var(--couleur-petit-texte);
     font-size: 1.25rem
@@ -61,7 +65,7 @@ a{
 }
 
 .border_tuile:hover {
-  background: #1f1b16;
+  background: #d45422c5;
   color: #f6f1e7;
 }
 
@@ -69,4 +73,8 @@ a{
     background-color: var(--couleur-principale-frise);
     box-shadow: inset 0 0 10px #42341a;
 
+}
+
+time{
+    color: var(--couleur-texte-mise-en-evidence);
 }
