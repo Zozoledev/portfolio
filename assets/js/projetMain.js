@@ -32,7 +32,7 @@ async function ChargerJSON(){
                 //H3
                 let a = document.createElement("a");
                 if(d.url == ""){
-                    a.href = "./../../entravaux.html";
+                    a.href = "./../../entravaux/entravaux.html";
                 }else{
                     a.href = d.url;
                     a.target = "_blank"; 
