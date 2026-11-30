@@ -1,7 +1,7 @@
 let projets = document.getElementById("projets");
 
 async function ChargerJSON(){
-    const json = await fetch('./../data/projetMain.json');
+    const json = await fetch('./../../data/projetMain.json');
     projets.replaceChildren();
     try{
         if(!json.ok){
