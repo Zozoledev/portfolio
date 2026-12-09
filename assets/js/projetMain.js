@@ -1,10 +1,11 @@
 let projets = document.getElementById("projets");
 
 async function ChargerJSON(){
-    const json = await fetch('./../data/projetMain.json'); 
+    const json = await fetch('zozoledev.github.io/data/projetMain.json'); 
     projets.replaceChildren();
     try{
         if(!json.ok){
+        
             throw new Error(`probleme avec json ${json.status}`);
         }
         const donnees = await json.json();
@@ -32,7 +33,7 @@ async function ChargerJSON(){
                 //H3
                 let a = document.createElement("a");
                 if(d.url == ""){
-                    a.href = "./../../entravaux/entravaux.html";
+                    a.href = "zozoledev.github.io/entravaux/entravaux.html";
                 }else{
                     a.href = d.url;
                     a.target = "_blank"; 
