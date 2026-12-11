@@ -155,3 +155,16 @@ time{
   width: 20%;
 }
 
+/* FOOTER */
+
+footer{
+  position: sticky;
+  bottom: 20px;
+}
+
+footer img{
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
