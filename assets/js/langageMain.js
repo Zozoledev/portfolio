@@ -10,7 +10,7 @@ function CreateRadio(categoryID, textContent){
     
     radio.id =  categoryID;
     radio.name = "langage";
-    radio.value = categoryID
+    radio.value = categoryID;
     if(categoryID == "all"){
         radio.checked = true;
     }
@@ -38,7 +38,7 @@ async function ChargerJSON(){
     fieldset.appendChild(legend);
 
     /*Ajouter le radio ALL*/
-    fieldset.appendChild(CreateRadio("all", "ALL"));
+    fieldset.appendChild(CreateRadio("all", "All"));
 
 
     
@@ -49,13 +49,21 @@ async function ChargerJSON(){
         const donnees = await json.json();
         if(donnees.projets.length > 0){
             for(const d of donnees.projets){
-                let categoryID = d.categoryID;
+                let categoryID = d.categoryId;
                 let language = d.language;
 
                 /*AJout div a fieldset*/
                 fieldset.appendChild(CreateRadio(categoryID, language));
 
             }
+        // Tu écoutes directement le fieldset que tu as déjà récupéré
+        fieldset.addEventListener('change', (event) => {
+            if (event.target.type === 'radio') {
+                const langageChoisi = event.target.value;
+                console.log('Filtre sélectionné :', langageChoisi);
+                // Appelle ici ta fonction pour filtrer/afficher les projets
+            }
+        });
         }
     }catch(error){
         console.error(`ERREUR WITH JSON ${error}`);
