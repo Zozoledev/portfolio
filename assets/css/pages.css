@@ -84,7 +84,7 @@ h1 {
 }
 
 .frise-liste{
-  flex: 0 0 100%; /* 100% pour 1 slide visible à la fois, ou une largeur fixe ex: 300px */
+  flex: 0 0 100%; 
   scroll-snap-align: start;
   place-items: center;
   display: grid;
@@ -157,15 +157,38 @@ time{
 
 /* FOOTER */
 
+
+body{
+  margin: 0;
+}
 footer{
-  position: sticky;
+  display: flex;
+  align-items: center;
+  gap: 5px;           
   bottom: 20px;
-  height: 10rem;
+  height: 5rem;
+  width: 100%;
+
+  
+  
+}
+
+
+footer p {
+  margin: 0;          
+} 
+
+footer a {
+  display: flex;      
+  align-items: center;
 }
 
 footer img{
-  width: 100%;
+  width: 28px;    
+  height: 28px;
   aspect-ratio: 16 / 9;
   object-fit: contain;
 }
+
+
 

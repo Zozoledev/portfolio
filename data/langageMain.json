@@ -1,0 +1,28 @@
+{
+   "projets" :[
+        {
+            "title": "BlocksWorld",
+            "language": "Java",
+            "categoryId": "java",
+            "tag": "Univ / IA",
+            "summary": "Bibliothèque d'IA symbolique, satisfaction de contraintes (CSP) et fouille de données.",
+            "points": [
+            "Solveurs Backtracking, Arc Consistency, MAC et planification A*/DFS",
+            "Extraction de motifs fréquents avec Apriori"
+            ],
+            "github": "https://github.com/zozoledev/BlocksWorld"
+        },
+        {
+            "title": "Dezerter",
+            "language": "C# / Unity",
+            "categoryId": "csharp",
+            "tag": "Groupe",
+            "summary": "Jeu de survie zombie 2D avec cycle jour/nuit et fortification.",
+            "points": [
+            "Interfaces créées avec UI Toolkit et animations 2D",
+            "Systèmes de loot, vagues d'ennemis et bots alliés"
+            ],
+            "github": "https://github.com/zozoledev/DezerterPublic"
+        }
+    ]
+}
