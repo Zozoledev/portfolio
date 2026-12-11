@@ -160,6 +160,7 @@ time{
 footer{
   position: sticky;
   bottom: 20px;
+  height: 10rem;
 }
 
 footer img{
