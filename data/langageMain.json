@@ -13,16 +13,88 @@
             "github": "https://github.com/zozoledev/BlocksWorld"
         },
         {
+            "title": "Taquin",
+            "language": "Java",
+            "categoryId": "java",
+            "tag": "Univ / Groupe",
+            "summary": "Jeu de puzzle à glissières réalisé en groupe, avec deux interfaces.",
+            "points": [
+            "Architecture MVC avec le design pattern Observer",
+            "Vue terminal et vue graphique Swing"
+            ],
+            "github": "https://github.com/Zozoledev/Taquin"
+        },
+        {
+            "title": "JeuBombeAutomatique",
+            "language": "Java",
+            "categoryId": "java",
+            "tag": "Univ / Groupe",
+            "summary": "Jeu de stratégie au tour par tour sur grille 2D, développé en équipe.",
+            "points": [
+            "Bombes, mines, tirs et bouclier",
+            "Architecture MVC et design patterns"
+            ],
+            "github": "https://github.com/Zozoledev/JeuBombeAutomatique"
+        },
+        {
             "title": "Dezerter",
             "language": "C# / Unity",
             "categoryId": "csharp",
-            "tag": "Groupe",
+            "tag": "Perso",
             "summary": "Jeu de survie zombie 2D avec cycle jour/nuit et fortification.",
             "points": [
             "Interfaces créées avec UI Toolkit et animations 2D",
             "Systèmes de loot, vagues d'ennemis et bots alliés"
             ],
             "github": "https://github.com/zozoledev/DezerterPublic"
+        },
+        {
+            "title": "Site des animaux (exoMVCR)",
+            "language": "PHP",
+            "categoryId": "php",
+            "tag": "Univ",
+            "summary": "Site web sur des animaux en PHP orienté objet.",
+            "points": [
+            "Architecture MVCR : routeur, vue, contrôleur et modèle",
+            "Stockage abstrait via une interface AnimalStorage"
+            ],
+            "github": ""
+        },
+        {
+            "title": "CringeBroker",
+            "language": "Python",
+            "categoryId": "python",
+            "tag": "Perso",
+            "summary": "Bot Discord avec simulation de marché boursier pour échanger des photos gênantes.",
+            "points": [
+            "discord.py, SQLAlchemy, Pillow, APScheduler et API Anthropic Vision",
+            "Hébergé sur mon serveur perso (Docker, Forgejo, Tailscale)"
+            ],
+            "github": ""
+        },
+        {
+            "title": "DAVAÏ",
+            "language": "JavaScript / React Native",
+            "categoryId": "javascript",
+            "tag": "Univ / Groupe",
+            "summary": "Application mobile de coordination de séances de sport à Caen.",
+            "points": [
+            "Application faite en VibeCodant imposé par l'université.",
+            "L'objectif était d'essayer de faire vendre l'application avec les GEA."
+            ],
+            "github": ""
+        },
+        {
+            "title": "CubeSolver",
+            "language": "C++",
+            "categoryId": "cpp",
+            "tag": "Duo",
+            "summary": "Résolution de Rubik's cube par la théorie des graphes, en vue d'un robot.",
+            "points": [
+            "Modèle du cube en C++ avec tables de mouvements",
+            "Architecture MVC prévue, vue 3D animée à venir"
+            ],
+            "github": ""
         }
     ]
 }

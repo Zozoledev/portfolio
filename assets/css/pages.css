@@ -81,6 +81,7 @@ h1 {
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
+  border-radius: 92% 8% 88% 12% / 12% 77% 23% 88% ;
 }
 
 .frise-liste{
