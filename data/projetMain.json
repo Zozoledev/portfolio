@@ -3,7 +3,7 @@
         {
             "nom": "Dezerter",
             "description": "Jeux 2D sous Unity",
-            "url" : "https://github.com/Zozoledev/Dezert"
+            "url" : "https://github.com/zozoledev/DezerterPublic"
         },
         {
             "nom": "CringeBroker",
@@ -13,7 +13,7 @@
         {
             "nom" : "CubeSolver",
             "description": "Résolveur de Rubik's Cube",
-            "url" : ""
+            "url" : "https://github.com/yaellgrs/CubeSolver"
 
         }
     ]
