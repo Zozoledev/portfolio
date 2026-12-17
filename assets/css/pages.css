@@ -40,7 +40,7 @@ h1 {
   padding-left: 3%;
 }
 
-.projet h3 {
+.projet > h3 {
   flex: 0 0 12rem; 
   padding-left: 3rem;
 }
@@ -192,4 +192,98 @@ footer img{
 }
 
 
+
+/*contact*/
+
+
+
+.allContact{
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 50px;
+}
+
+.allContact > h2{
+    grid-column: 1 / -1; /*élément commence à la ligne 1 de la grille et finit à la dernière ligne*/
+  
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 6px;
+  height: auto;
+  margin: 1rem;
+  
+}
+
+.contact h3, .contact p{
+  margin: 0;
+  padding: 0;
+}
+
+.allContact h2 {
+  margin-top: 0;
+  margin-bottom: 0;
+  
+}
+
+.formContact{
+   display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 6px;
+  height: auto;
+  margin: 1rem;
+  border-bottom: 1px solid #1f1b16;
+  padding-bottom: 5px;
+  
+}
+
+.borderBot{
+  border-bottom: 1px solid #1f1b16;
+  
+}
+  
+input, textarea{
+    box-sizing: border-box;
+    background: transparent;
+    border: 0;
+    padding: 10px 0 12px;
+    font: inherit;
+  color: inherit;
+}
+
+.alignementContact{
+  margin-top: -30px;
+}
+
+input:focus,
+textarea:focus {
+  border-bottom: 2px solid #b5390b;
+}
+
+input[type="submit"] {
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  background: #1f1b16;
+  color: #f5f0e6;
+  border: 2px solid #1f1b16;
+  border-radius: 16px;
+  padding: 12px 28px;
+  min-height: 48px;
+}
+
+input[type="submit"]:hover {
+  background: #b5390b;
+  border-color: #b5390b;
+}
+
+input[type="submit"]:focus-visible {
+  outline: 2px solid #b5390b;
+  outline-offset: 3px;
+}
 

@@ -94,7 +94,19 @@
             "Modèle du cube en C++ avec tables de mouvements",
             "Architecture MVC prévue, vue 3D animée à venir"
             ],
-            "github": ""
+            "github": "https://github.com/yaellgrs/CubeSolver"
+        },
+        {
+            "title": "RiftBounds",
+            "language": "C# / Unity",
+            "categoryId": "csharp",
+            "tag": "Proto",
+            "summary": "Prototype d'une version PC du jeu de cartes Riftbound.",
+            "points": [
+            "Système de carte avec différentes zone de plateau.",
+            "Projet de fan non officiel, sans lien avec Riot Games ni avec le jeu Riftbound. "
+            ],
+            "github": "https://github.com/Zozoledev/RiftboundsProject/tree/mainru"
         }
     ]
 }
