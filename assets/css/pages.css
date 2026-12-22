@@ -92,6 +92,7 @@ h1 {
   grid-template-columns: repeat(3,1fr);
   padding-top: 2rem;
   padding-bottom: 2rem;
+
   
 }
 
@@ -287,3 +288,16 @@ input[type="submit"]:focus-visible {
   outline-offset: 3px;
 }
 
+/*pour telephone */
+
+@media (max-width: 600px) {
+  .frise-liste {
+    grid-template-columns: 1fr; /* une seule colonne */
+    row-gap: 2rem;              /* l'espace entre les étapes */
+    padding-left: 0;            /* enlève le retrait par défaut du ol */
+  }
+
+  .frises {
+    border-radius: 2rem;
+  }
+}
